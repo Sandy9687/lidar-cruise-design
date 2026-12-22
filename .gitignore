@@ -1,0 +1,8 @@
+data/raw/
+data/*.duckdb
+data/*.db
+*.npy
+*.npz
+*.laz
+__pycache__/
+.ipynb_checkpoints/
